@@ -1,0 +1,19 @@
+# Compiled files
+*.o
+*.out
+*.exe
+a.out
+
+# macOS system and debug files
+.DS_Store
+*.dSYM/
+
+# Temporary files
+tempCodeRunnerFile.c
+
+# IDE settings
+.vscode/
+.idea/
+
+# Build directory
+build/
